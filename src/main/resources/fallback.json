@@ -1,0 +1,878 @@
+{
+  "code": 200,
+  "data": {
+    "channelslist": [
+      "央视",
+      "卫视",
+      "少儿",
+      "高清测试",
+      "高清频道",
+      "本地测试频道",
+      "本地频道",
+      "陕西频道"
+    ],
+    "items": [
+      {
+        "channelCode": "15",
+        "channelKey": "1",
+        "channelName": "中央一套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-1",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3334327C317C31323030307C63637476317C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234323A31383038302F575330303030303030325F3334325B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3531357C317C383030307CE4B8ADE5A4AEE4B880E5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "16",
+        "channelKey": "2",
+        "channelName": "中央二套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-2",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335317C317C31323030307CE4B8ADE5A4AE32E5A597312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335315B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3531367C317C383030307CE4B8ADE5A4AEE4BA8CE5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "3",
+        "channelName": "中央三套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303336307C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "17",
+        "channelKey": "4",
+        "channelName": "中央四套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-4",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335327C317C31323030307CE4B8ADE5A4AE34E5A597312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335325B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3135327C317C383030307C63637476347C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "5",
+        "channelName": "中央五套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303336317C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "6",
+        "channelName": "中央六套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303336327C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "18",
+        "channelKey": "7",
+        "channelName": "中央七套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-7",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335337C317C31323030307CE4B8ADE5A4AE37E5A597312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335335B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3135367C317C383030307C63637476377C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "8",
+        "channelName": "中央八套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303336337C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "19",
+        "channelKey": "9",
+        "channelName": "中央九套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-9",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335347C317C31323030307CE4B8ADE5A4AE39E5A597312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335345B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532317C317C383030307CE4B8ADE5A4AEE4B99DE5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "20",
+        "channelKey": "10",
+        "channelName": "中央十套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-10",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3334367C317C31323030307C6363747631307C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234323A31383038302F575330303030303030325F3334365B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532327C317C383030307CE4B8ADE5A4AEE58D81E5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "21",
+        "channelKey": "11",
+        "channelName": "中央十一套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-11",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335357C317C31323030307CE4B8ADE5A4AE3131E5A5977C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335355B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3138387C317C383030307C4343545631317C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "22",
+        "channelKey": "12",
+        "channelName": "中央十二套",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-12",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3339317C317C31323030307CE4B8ADE5A4AE3132E5A5977C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3339315B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3138397C317C383030307C4343545631327C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "23",
+        "channelKey": "13",
+        "channelName": "中央新闻",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-13",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335367C317C31323030307CE4B8ADE5A4AE3133E5A597312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335365B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532337C317C383030307CE4B8ADE5A4AEE58D81E4B889E5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "24",
+        "channelKey": "14",
+        "channelName": "中央少儿",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-14",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335377C317C31323030307CE4B8ADE5A4AEE5B091E584BF7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335375B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3139327C317C383030307C6363747673657C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "26",
+        "channelKey": "15",
+        "channelName": "中央音乐",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=CCTV-15",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335387C317C31323030307CE4B8ADE5A4AEE99FB3E4B9907C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335385B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3139337C317C383030307C6363747679797C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "28",
+        "channelKey": "16",
+        "channelName": "CGTN",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3139307C317C383030307C434354562D6E6577737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "17",
+        "channelName": "CCTV-17",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303335387C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "央视"
+      },
+      {
+        "channelCode": "30",
+        "channelKey": "18",
+        "channelName": "陕西卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=shan3xi",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337367C317C31323030307CE99995E8A5BFE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337365B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532367C317C383030307CE99995E8A5BFE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "31",
+        "channelKey": "19",
+        "channelName": "浙江卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=zhejiang",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3335397C317C31323030307CE6B599E6B19FE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3335395B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532347C317C383030307CE6B599E6B19FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "32",
+        "channelKey": "20",
+        "channelName": "湖南卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=hunan",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3334387C317C31323030307C686E77737C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234323A31383038302F575330303030303030325F3334385B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3636307C317C383030307CE6B996E58D97E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "33",
+        "channelKey": "21",
+        "channelName": "东方卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=dongfang",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336307C317C31323030307CE4B89CE696B9E58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336305B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3534317C317C383030307CE4B89CE696B9E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "34",
+        "channelKey": "22",
+        "channelName": "江苏卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=jiangsu",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3334377C317C31323030307C6A7377737C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234323A31383038302F575330303030303030325F3334375B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3139387C317C383030307CE6B19FE88B8FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "35",
+        "channelKey": "23",
+        "channelName": "安徽卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=anhui",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336317C317C31323030307CE5AE89E5BEBDE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336315B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3139397C317C383030307CE5AE89E5BEBDE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "36",
+        "channelKey": "24",
+        "channelName": "北京卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=beijing",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336327C317C31323030307CE58C97E4BAACE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336325B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3230307C317C383030307CE58C97E4BAACE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "46",
+        "channelKey": "25",
+        "channelName": "深圳卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=shenzhen",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336337C317C31323030307CE6B7B1E59CB3E58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336335B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3230317C317C383030307CE6B7B1E59CB3E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "45",
+        "channelKey": "26",
+        "channelName": "旅游卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=lvyou",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336347C317C31323030307CE69785E6B8B8E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336345B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3230327C317C383030307CE69785E6B8B8E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "43",
+        "channelKey": "27",
+        "channelName": "重庆卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=chongqing",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336367C317C31323030307CE9878DE5BA86E58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336365B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3133347C317C383030307C637177737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "42",
+        "channelKey": "28",
+        "channelName": "山东卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=shandong",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336377C317C31323030307CE5B1B1E4B89CE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336375B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3133337C317C383030307C736477737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "41",
+        "channelKey": "29",
+        "channelName": "贵州卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=guizhou",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336387C317C31323030307CE8B4B5E5B79EE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336385B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3133317C317C383030307C677A77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "40",
+        "channelKey": "30",
+        "channelName": "吉林卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=jilin",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336397C317C31323030307CE59089E69E97E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336395B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3133307C317C383030307C6A6C77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "39",
+        "channelKey": "31",
+        "channelName": "辽宁卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=liaoning",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337307C317C31323030307CE8BEBDE5AE81E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337305B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132397C317C383030307C6C6E77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "38",
+        "channelKey": "32",
+        "channelName": "天津卫视",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132387C317C383030307C746A77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "37",
+        "channelKey": "33",
+        "channelName": "广东卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=guangdong",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337327C317C31323030307CE5B9BFE4B89CE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337325B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132377C317C383030307C676477737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "56",
+        "channelKey": "34",
+        "channelName": "黑龙江卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=heilongjiang",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337337C317C31323030307CE9BB91E9BE99E6B19FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337335B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132347C317C383030307C686C6A77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "55",
+        "channelKey": "35",
+        "channelName": "东南卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=dongnan",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337347C317C31323030307CE4B89CE58D97E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337345B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132337C317C383030307C646E77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "54",
+        "channelKey": "36",
+        "channelName": "广西卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=guangxi",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337377C317C31323030307CE5B9BFE8A5BFE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337375B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132307C317C383030307C677877737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "53",
+        "channelKey": "37",
+        "channelName": "河南卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=henan",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337357C317C31323030307CE6B2B3E58D97E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337355B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3132327C317C383030307C68656E77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "52",
+        "channelKey": "38",
+        "channelName": "云南卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=yunnan",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337387C317C31323030307CE4BA91E58D97E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337385B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131397C317C383030307C796E77737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "51",
+        "channelKey": "39",
+        "channelName": "四川卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=sichuan",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3337397C317C31323030307CE59B9BE5B79DE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3337395B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131387C317C383030307C736377737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "50",
+        "channelKey": "40",
+        "channelName": "湖北卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=hubei",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338307C317C31323030307CE6B996E58C97E58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338305B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131377C317C383030307C68756277737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "49",
+        "channelKey": "41",
+        "channelName": "河北卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=hebei",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338317C317C31323030307CE6B2B3E58C97E58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338315B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131357C317C383030307C68656277737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "48",
+        "channelKey": "42",
+        "channelName": "江西卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=jiangxi",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338327C317C31323030307CE6B19FE8A5BFE58DABE8A786312E374D7C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338325B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131347C317C383030307C6A7877737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "47",
+        "channelKey": "43",
+        "channelName": "山西卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=shanxi",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338337C317C31323030307CE5B1B1E8A5BFE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338335B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131337C317C383030307C73616E7877737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "76",
+        "channelKey": "44",
+        "channelName": "内蒙古卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=neimenggu",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338347C317C31323030307CE58685E89299E58FA4E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338345B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131327C317C383030307C6E6D6777737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "75",
+        "channelKey": "45",
+        "channelName": "宁夏卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=ningxia",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338357C317C31323030307CE5AE81E5A48FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338355B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3131317C317C383030307C6E7877737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "74",
+        "channelKey": "46",
+        "channelName": "新疆卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=xinjiang",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338367C317C31323030307CE696B0E79686E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338365B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3534307C317C383030307CE696B0E79686E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "73",
+        "channelKey": "47",
+        "channelName": "西藏卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=xizang",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338377C317C31323030307CE8A5BFE8978FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338375B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533397C317C383030307CE8A5BFE8978FE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "72",
+        "channelKey": "48",
+        "channelName": "青海卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=qinghai",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338387C317C31323030307CE99D92E6B5B7E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338385B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533387C317C383030307CE99D92E6B5B7E58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "71",
+        "channelKey": "49",
+        "channelName": "甘肃卫视",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=gansu",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3338397C317C31323030307CE79498E88283E58DABE8A7867C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3338395B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3130377C317C383030307C677377737C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "70",
+        "channelKey": "50",
+        "channelName": "兵团卫视",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3137347C317C383030307CE585B5E59BA2E58DABE8A786207C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "101",
+        "channelKey": "51",
+        "channelName": "CCTV1 HD",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3634387C317C383030307CE4B89CE696B9E58DABE8A786E9AB98E6B885E6B58BE8AF957C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "98",
+        "channelKey": "52",
+        "channelName": "CCTV13-测试",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3638397C317C383030307C434354563133324B7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "87",
+        "channelKey": "53",
+        "channelName": "CCTV-17 HD",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303335397C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "100",
+        "channelKey": "54",
+        "channelName": "江西卫视-测试",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3733317C317C383030307C4A5857532D746573747C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "99",
+        "channelKey": "55",
+        "channelName": "浙江卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3639317C317C383030307C5A4A57534844323530307C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "97",
+        "channelKey": "56",
+        "channelName": "湖南卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3731397C317C383030307C686E777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "96",
+        "channelKey": "57",
+        "channelName": "江苏卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3731387C317C383030307C6A73777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "95",
+        "channelKey": "58",
+        "channelName": "东方卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3732357C317C383030307C6466777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "94",
+        "channelKey": "59",
+        "channelName": "北京卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3732347C317C383030307C626A777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "93",
+        "channelKey": "60",
+        "channelName": "天津卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3732337C317C383030307C746A777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "92",
+        "channelKey": "61",
+        "channelName": "安徽卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3732397C317C383030307C6168777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "91",
+        "channelKey": "62",
+        "channelName": "湖北卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3732377C317C383030307C687562777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "90",
+        "channelKey": "63",
+        "channelName": "广东卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3732327C317C383030307C6764777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "89",
+        "channelKey": "64",
+        "channelName": "山东卫视-高清",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3732367C317C383030307C7364777368647C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "65",
+        "channelName": "陕西1套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303235357C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "66",
+        "channelName": "陕西2套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236327C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "67",
+        "channelName": "陕西3套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236337C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "68",
+        "channelName": "陕西4套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236347C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "69",
+        "channelName": "陕西5套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236357C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "70",
+        "channelName": "乐家购物",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236367C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "71",
+        "channelName": "陕西7套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236377C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "72",
+        "channelName": "陕西8套",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236387C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "73",
+        "channelName": "农林卫视",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236397C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "75",
+        "channelName": "西安教育台",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303037317C7C7C7C687474707C74735B2F63686E5D5B74735D315B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "陕西频道"
+      },
+      {
+        "channelCode": "69",
+        "channelKey": "81",
+        "channelName": "金鹰卡通",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533367C317C383030307CE98791E9B9B0E58DA1E9809A7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "少儿"
+      },
+      {
+        "channelCode": "68",
+        "channelKey": "82",
+        "channelName": "卡酷动画",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533357C317C383030307CE58DA1E985B7E58AA8E794BB7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "少儿"
+      },
+      {
+        "channelCode": "67",
+        "channelKey": "83",
+        "channelName": "优漫卡通",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533347C317C383030307CE4BC98E6BCABE58DA1E9809A7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "少儿"
+      },
+      {
+        "channelCode": "86",
+        "channelKey": "84",
+        "channelName": "炫酷卡通",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533337C317C383030307CE782ABE985B7E58DA1E9809A7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "少儿"
+      },
+      {
+        "channelCode": "85",
+        "channelKey": "85",
+        "channelName": "嘉佳卡通",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3533327C317C383030307CE59889E4BDB3E58DA1E9809A7C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "少儿"
+      },
+      {
+        "channelCode": "88",
+        "channelKey": "87",
+        "channelName": "CCTV1-测试",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3733327C317C383030307C43435456312D746573747C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "88",
+        "channelName": "CCTV13-测试2",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303234377C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "89",
+        "channelName": "东方卫视-测试",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303234397C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "90",
+        "channelName": "江苏卫视-测试",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303235307C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "91",
+        "channelName": "东方卫视-测试2",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303235317C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+        "type": "高清测试"
+      },
+      {
+        "channelCode": "44",
+        "channelKey": "92",
+        "channelName": "中国教育电视台",
+        "factoryType": "SW",
+        "playBackBill": "http://sxtvprogram.wasu.tv/live_playbill/servlet/RequestCheck?channelName=zhongguojiaoyu",
+        "playBackUrl": "http://shanxiunicom.livestr.wasu.tv/?uuid=5B63686E5D575330303030303030327C3336357C317C31323030307CE4B8ADE59BBDE69599E882B2E794B5E8A786E58FB07C687474707C74735B2F63686E5D5B74735D317C687474703A2F2F3132352E3231302E3230342E3234333A31383038302F575330303030303030325F3336355B2F74735DVSDNSOOONERCOM00",
+        "playUrl": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030347C3230337C317C383030307CE4B8ADE59BBDE69599E882B2E794B5E8A786E58FB07C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+        "type": "卫视"
+      },
+      {
+        "channelCode": "",
+        "channelKey": "96",
+        "channelName": "CHTV-淳化",
+        "factoryType": "SW",
+        "playBackBill": "",
+        "playBackUrl": "",
+        "playUrl": "http://shanxiunicom.swlive.wasu.tv:801/sx/500001.ts",
+        "type": "陕西频道"
+      }
+    ]
+  },
+  "message": "请求成功！"
+}
