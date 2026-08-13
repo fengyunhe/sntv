@@ -1,4 +1,14 @@
 HELP.md
+
+### OS / macOS ###
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+.Trashes
+.fuse_hidden*
+.directory
+*.log
+
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar

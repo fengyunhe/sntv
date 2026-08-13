@@ -2,19 +2,16 @@ package cn.firegod.study.sntv;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.springframework.util.ResourceUtils;
 
-import java.io.File;
-import java.io.FileInputStream;
 import java.io.IOException;
 import java.net.HttpURLConnection;
 import java.nio.charset.Charset;
-import java.nio.charset.StandardCharsets;
 
 public class Converter {
 
     private static final ObjectMapper objectMapper = new ObjectMapper();
     private static long lastTime = 0L;
+    private static String cacheJson = null;
 
     public static String convert() throws IOException {
         String json = null;
@@ -24,6 +21,7 @@ public class Converter {
             try {
                 json = getRespBody();
                 lastTime = System.currentTimeMillis();
+                cacheJson = json;
                 System.out.println(json);
             } catch (IOException e) {
                 e.printStackTrace();
@@ -44,14 +42,7 @@ public class Converter {
     }
 
     private static String useLocalCache() throws IOException {
-        String json;
-        File file = ResourceUtils.getFile("classpath:fallback.json");
-        byte[] bytes;
-        try (FileInputStream fileInputStream = new FileInputStream(file)) {
-            bytes = fileInputStream.readAllBytes();
-        }
-        json = new String(bytes, StandardCharsets.UTF_8);
-        return json;
+        return cacheJson;
     }
 
     private static String getRespBody() throws IOException {

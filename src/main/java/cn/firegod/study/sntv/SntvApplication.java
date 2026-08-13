@@ -10,7 +10,7 @@ import java.io.IOException;
 
 @SpringBootApplication
 @Controller
-public class SntvApplication {
+public class SntvApplication   {
 
     public static void main(String[] args) {
         SpringApplication.run(SntvApplication.class, args);

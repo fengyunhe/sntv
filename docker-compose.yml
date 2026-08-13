@@ -1,0 +1,8 @@
+services:
+  sntv:
+    image: krccr.ccs.tencentyun.com/firegod/sntv:0.0.1
+    platform: linux/amd64
+    container_name: sntv
+    ports:
+      - "7979:7979"
+    restart: unless-stopped
